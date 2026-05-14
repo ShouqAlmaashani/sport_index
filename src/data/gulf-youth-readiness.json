@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "titleAr": "بيانات تحليلية — مسقط وصلالة",
+    "sourceNoteAr": "مجموعة تحليلية محلية للعرض المستقر",
+    "lastUpdated": "2026-05-01"
+  },
+  "cities": {
+    "muscat": {
+      "id": "muscat",
+      "nameAr": "مسقط",
+      "youthPopulation": 428000,
+      "sportsParticipationRate": 58.4,
+      "obesityRate": 21.2,
+      "unemploymentRate": 8.1,
+      "facilityCoveragePer10k": 4.6,
+      "facilitiesCount": 197,
+      "readinessIndex": 76.8,
+      "pillars": {
+        "physicalActivity": 72,
+        "facilityAvailability": 81,
+        "publicHealth": 74,
+        "femaleParticipation": 63,
+        "sportsEmployment": 69,
+        "serviceAccess": 78
+      }
+    },
+    "salalah": {
+      "id": "salalah",
+      "nameAr": "صلالة",
+      "youthPopulation": 186000,
+      "sportsParticipationRate": 52.7,
+      "obesityRate": 24.6,
+      "unemploymentRate": 10.4,
+      "facilityCoveragePer10k": 3.9,
+      "facilitiesCount": 72,
+      "readinessIndex": 68.5,
+      "pillars": {
+        "physicalActivity": 66,
+        "facilityAvailability": 70,
+        "publicHealth": 68,
+        "femaleParticipation": 57,
+        "sportsEmployment": 62,
+        "serviceAccess": 71
+      }
+    }
+  },
+  "series": {
+    "physicalActivity": [
+      { "year": "2019", "muscat": 49.2, "salalah": 44.1 },
+      { "year": "2020", "muscat": 47.1, "salalah": 42.3 },
+      { "year": "2021", "muscat": 50.4, "salalah": 44.8 },
+      { "year": "2022", "muscat": 53.8, "salalah": 47.2 },
+      { "year": "2023", "muscat": 55.2, "salalah": 49.6 },
+      { "year": "2024", "muscat": 58.4, "salalah": 52.7 }
+    ],
+    "obesity": [
+      { "year": "2019", "muscat": 23.8, "salalah": 26.1 },
+      { "year": "2020", "muscat": 24.4, "salalah": 26.9 },
+      { "year": "2021", "muscat": 23.1, "salalah": 25.8 },
+      { "year": "2022", "muscat": 22.4, "salalah": 25.2 },
+      { "year": "2023", "muscat": 21.8, "salalah": 24.9 },
+      { "year": "2024", "muscat": 21.2, "salalah": 24.6 }
+    ],
+    "unemployment": [
+      { "year": "2019", "muscat": 9.4, "salalah": 11.2 },
+      { "year": "2020", "muscat": 10.8, "salalah": 12.9 },
+      { "year": "2021", "muscat": 9.9, "salalah": 12.1 },
+      { "year": "2022", "muscat": 8.9, "salalah": 11.3 },
+      { "year": "2023", "muscat": 8.4, "salalah": 10.8 },
+      { "year": "2024", "muscat": 8.1, "salalah": 10.4 }
+    ],
+    "participation": [
+      { "year": "2019", "muscat": 49.2, "salalah": 44.1 },
+      { "year": "2020", "muscat": 47.1, "salalah": 42.3 },
+      { "year": "2021", "muscat": 50.4, "salalah": 44.8 },
+      { "year": "2022", "muscat": 53.8, "salalah": 47.2 },
+      { "year": "2023", "muscat": 55.2, "salalah": 49.6 },
+      { "year": "2024", "muscat": 58.4, "salalah": 52.7 }
+    ],
+    "facilityAccess": [
+      { "year": "2019", "muscat": 68, "salalah": 61 },
+      { "year": "2020", "muscat": 69, "salalah": 60 },
+      { "year": "2021", "muscat": 72, "salalah": 64 },
+      { "year": "2022", "muscat": 74, "salalah": 65 },
+      { "year": "2023", "muscat": 76, "salalah": 67 },
+      { "year": "2024", "muscat": 79, "salalah": 71 }
+    ],
+    "readinessIndex": [
+      { "year": "2019", "muscat": 66.2, "salalah": 60.4 },
+      { "year": "2020", "muscat": 65.1, "salalah": 59.2 },
+      { "year": "2021", "muscat": 68.8, "salalah": 61.5 },
+      { "year": "2022", "muscat": 71.1, "salalah": 63.8 },
+      { "year": "2023", "muscat": 74.9, "salalah": 67.2 },
+      { "year": "2024", "muscat": 76.8, "salalah": 68.5 }
+    ]
+  },
+  "regional": [
+    {
+      "id": "muscat",
+      "nameAr": "محافظة مسقط",
+      "scopeAr": "محافظة",
+      "readinessIndex": 76.8,
+      "participation": 58.4,
+      "obesity": 21.2,
+      "unemployment": 8.1,
+      "facilityCoveragePer10k": 4.6,
+      "lat": 23.588,
+      "lng": 58.3829
+    },
+    {
+      "id": "dhofar",
+      "nameAr": "محافظة ظفار",
+      "scopeAr": "محافظة",
+      "readinessIndex": 68.5,
+      "participation": 52.7,
+      "obesity": 24.6,
+      "unemployment": 10.4,
+      "facilityCoveragePer10k": 3.9,
+      "lat": 17.0197,
+      "lng": 54.0897
+    },
+    {
+      "id": "north_batinah",
+      "nameAr": "محافظة شمال الباطنة",
+      "scopeAr": "محافظة",
+      "readinessIndex": 71.4,
+      "participation": 54.2,
+      "obesity": 22.8,
+      "unemployment": 9.2,
+      "facilityCoveragePer10k": 4.1,
+      "lat": 24.172,
+      "lng": 56.7188
+    },
+    {
+      "id": "ad_dakhiliyah",
+      "nameAr": "محافظة الداخلية",
+      "scopeAr": "محافظة",
+      "readinessIndex": 69.8,
+      "participation": 53.1,
+      "obesity": 23.4,
+      "unemployment": 9.6,
+      "facilityCoveragePer10k": 3.7,
+      "lat": 22.9333,
+      "lng": 57.5333
+    },
+    {
+      "id": "north_sharqiyah",
+      "nameAr": "محافظة شمال الشرقية",
+      "scopeAr": "محافظة",
+      "readinessIndex": 70.6,
+      "participation": 53.8,
+      "obesity": 22.9,
+      "unemployment": 9.0,
+      "facilityCoveragePer10k": 3.8,
+      "lat": 22.5,
+      "lng": 59.5
+    },
+    {
+      "id": "south_al_batinah",
+      "nameAr": "محافظة جنوب الباطنة",
+      "scopeAr": "محافظة",
+      "readinessIndex": 72.1,
+      "participation": 55.0,
+      "obesity": 22.1,
+      "unemployment": 8.7,
+      "facilityCoveragePer10k": 4.2,
+      "lat": 23.709,
+      "lng": 57.887
+    }
+  ],
+  "forecasts": {
+    "participation": [
+      { "year": "2024", "muscat": 58.4, "salalah": 52.7 },
+      { "year": "2025", "muscat": 59.1, "salalah": 53.2 },
+      { "year": "2026", "muscat": 59.8, "salalah": 54.6 },
+      { "year": "2027", "muscat": 60.2, "salalah": 54.4 },
+      { "year": "2028", "muscat": 61.3, "salalah": 55.7 }
+    ],
+    "obesity": [
+      { "year": "2024", "muscat": 21.2, "salalah": 24.6 },
+      { "year": "2025", "muscat": 20.6, "salalah": 24.1 },
+      { "year": "2026", "muscat": 20.3, "salalah": 23.9 },
+      { "year": "2027", "muscat": 19.9, "salalah": 24.2 },
+      { "year": "2028", "muscat": 19.2, "salalah": 23.1 }
+    ],
+    "unemployment": [
+      { "year": "2024", "muscat": 8.1, "salalah": 10.4 },
+      { "year": "2025", "muscat": 7.7, "salalah": 10.0 },
+      { "year": "2026", "muscat": 7.4, "salalah": 10.2 },
+      { "year": "2027", "muscat": 7.1, "salalah": 9.7 },
+      { "year": "2028", "muscat": 6.9, "salalah": 9.4 }
+    ],
+    "readinessIndex": [
+      { "year": "2024", "muscat": 76.8, "salalah": 68.5 },
+      { "year": "2025", "muscat": 77.4, "salalah": 68.8 },
+      { "year": "2026", "muscat": 77.9, "salalah": 69.6 },
+      { "year": "2027", "muscat": 78.1, "salalah": 69.2 },
+      { "year": "2028", "muscat": 79.3, "salalah": 70.8 }
+    ]
+  }
+}

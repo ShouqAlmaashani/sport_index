@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "datasetId": "mock-youth-estimates-oman",
+    "title": "Mock — Youth estimates by governorate",
+    "description": "بيانات بنفس شكل التكامل؛ للاختبار دون اتصال بالواجهة الحية.",
+    "source": "local-json",
+    "updatedAt": "2026-05-01"
+  },
+  "dimensions": [
+    {
+      "id": "region",
+      "label": "Governorate",
+      "role": "region",
+      "values": [
+        { "id": "muscat", "label": "Muscat", "aliases": ["مسقط", "MU"] },
+        { "id": "dhofar", "label": "Dhofar", "aliases": ["ظفار", "صلالة", "Salalah", "DH"] }
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "youth_population",
+      "label": "Youth population (estimate)",
+      "dimensionId": "metric",
+      "unit": "count"
+    },
+    {
+      "id": "sports_participation_rate",
+      "label": "Sports participation rate",
+      "dimensionId": "metric",
+      "unit": "percent"
+    }
+  ],
+  "dates": ["2019", "2020", "2021", "2022", "2023", "2024"],
+  "regionDimensionId": "region",
+  "timeDimensionId": "time",
+  "values": [
+    [[410000, 175000], [48.2, 43.1]],
+    [[412500, 176200], [47.1, 41.8]],
+    [[418000, 178800], [49.5, 44.6]],
+    [[422000, 181000], [51.2, 46.2]],
+    [[425500, 184200], [54.1, 49.0]],
+    [[428000, 186000], [58.4, 52.7]]
+  ]
+}
